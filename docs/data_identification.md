@@ -47,5 +47,3 @@ Value: Mendukung kurasi playlist, pembandingan genre, persiapan model popularita
 | tempo | FLOAT64 | Tempo (BPM) | 87.917 |
 | time_signature | INT64 | Birama per bar | 4 |
 | track_genre | STRING | Genre lagu | acoustic |
-
-Definisi fitur audio mengikuti dokumentasi Spotify; cocokkan dengan halaman dataset.
