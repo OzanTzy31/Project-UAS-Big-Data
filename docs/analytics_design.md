@@ -24,7 +24,7 @@ Dataset Spotify yang memiliki kolom tahun dicatat sebagai pengembangan, bukan ha
 | ------------- | --------------------------------------- | ------------------------------ |
 | Granularitas  | satu lagu di satu genre                 | satu lagu (artis+judul+durasi) |
 | Baris         | 102.222                                 | 82.924                         |
-| Kolom         | [ISI dari tab Schema]                   | [ISI]                          |
+| Kolom         | 25 Kolom                                | 25 Kolom                       |
 | Cluster       | track_genre                             | tidak ada                      |
 | Dipakai untuk | analisis per genre                      | analisis per lagu              |
 | Partisi       | tidak dipakai (tidak ada kolom tanggal) | -                              |
