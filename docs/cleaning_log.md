@@ -45,3 +45,16 @@ Total baris dibuang v1: 614 (114.000 ke 113.386). Rincian no. 4 adalah sisa hitu
 | Popularity 0 | 14,05% | tidak diukur | 7,86% |
 | Nilai di luar rentang | 1 + 157 + 163 (ada tumpang tindih) | 0 | 0 |
 | Ukuran data | 23.49 MB | 23.34 MB | 21.05 MB |
+
+## Iterasi 2: Pipeline Pandas dan Verifikasi Silang
+
+Aturan cleaning dari prototipe SQL direplikasi di Pandas (Google Colab), lalu hasilnya
+dimuat ke BigQuery sebagai `spotify_clean_v2_pandas`.
+
+| Indikator         | Pandas  | BigQuery SQL |
+| ----------------- | ------- | ------------ |
+| raw               | 114.000 | 114.000      |
+| clean v1          | 113.386 | 113.386      |
+| clean v2          | 102.222 | 102.222      |
+| lagu unik global  | 82.924  | 82.924       |
+| popularity 0 (v2) | 7,86%   | 7,86%        |
